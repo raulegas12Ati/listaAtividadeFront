@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Compromisso</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="page-header">
+        <a href="../index.html" class="btn-back" id="btnVoltar">Voltar</a>
+    </header>
+
+    <main class="page-content">
+        <div class="page-card">
+            <h2>Cadastrar Compromisso</h2>
+            
+            <form id="formularioCompromisso" class="form-compromisso">
+                <div class="form-group">
+                    <label for="titulo">Título:</label>
+                    <input type="text" id="titulo" name="titulo" placeholder="Digite o título do compromisso" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="horario">Horário:</label>
+                    <input type="time" id="horario" name="horario" required>
+                </div>
+
+                <button type="button" class="btn-submit" onclick="cadastrarCompromisso()">Cadastrar</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="../index.js"></script>
+</body>
+</html>
